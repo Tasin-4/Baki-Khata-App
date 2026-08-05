@@ -1,0 +1,18 @@
+{
+  "short_name": "বাকির হিসাব",
+  "name": "বাকির হিসাব - Grocery Customer Credit Tracker",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "type": "image/svg+xml",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#faf5ff",
+  "theme_color": "#8b5cf6",
+  "display": "standalone",
+  "orientation": "portrait",
+  "description": "গ্রাহকের বাকির হিসাব ও হোয়াটসঅ্যাপ রিমাইন্ডার অ্যাপ"
+}

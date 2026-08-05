@@ -1,0 +1,6 @@
+{
+  "name": "বাকির হিসাব - Baki Khata",
+  "description": "Smart Grocery Store Customer Credit & Transaction Ledger app with WhatsApp reminders, Bengali/English support, analytics, and PWA mobile installation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
